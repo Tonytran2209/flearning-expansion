@@ -1,0 +1,64 @@
+{
+  "channels": [
+    "LinkedIn",
+    "Reddit",
+    "X",
+    "Instagram"
+  ],
+  "profiles": {
+    "codex": {
+      "model": "inherit",
+      "overrides": {}
+    },
+    "claude": {
+      "model": "inherit",
+      "overrides": {}
+    },
+    "gemini": {
+      "model": "inherit",
+      "overrides": {}
+    }
+  },
+  "roles": {
+    "manager": {
+      "effort": "high",
+      "target_output_tokens": 900
+    },
+    "history": {
+      "effort": "low",
+      "target_output_tokens": 1200
+    },
+    "research": {
+      "effort": "medium",
+      "target_output_tokens": 1600
+    },
+    "social": {
+      "effort": "low",
+      "target_output_tokens": 1000
+    },
+    "profile": {
+      "effort": "high",
+      "target_output_tokens": 1800
+    },
+    "account": {
+      "effort": "medium",
+      "target_output_tokens": 1100
+    },
+    "production": {
+      "effort": "high",
+      "target_output_tokens": 1500
+    },
+    "proposal": {
+      "effort": "medium",
+      "target_output_tokens": 950
+    },
+    "meeting": {
+      "effort": "medium",
+      "target_output_tokens": 1300
+    },
+    "audit": {
+      "effort": "high",
+      "target_output_tokens": 1000
+    }
+  }
+}
